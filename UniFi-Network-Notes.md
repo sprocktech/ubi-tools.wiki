@@ -5,6 +5,8 @@
 - [Upgrading from the latest patch to a newer minor version will work](https://community.ubnt.com/t5/UniFi-Routing-Switching/UniFi-SDN-Controller-5-6-40-LTS-Stable-has-been-released/m-p/2563704/highlight/true#M117245) from [UBNT-MikeD](https://community.ubnt.com/t5/user/viewprofilepage/user-id/155446)
 - [LTS version for UAP-AC Gen1, UAP-AC Outdoor and PicoM2](https://community.ubnt.com/t5/UniFi-Updates-Blog/UAP-AC-UAP-AC-Outdoor-LTS-Announcement/ba-p/2059058) from [UBNT-APieper](https://community.ubnt.com/t5/user/viewprofilepage/user-id/312227)
 - [RPM package for UniFi on REHL/CentOS](https://community.ubnt.com/t5/UniFi-Wireless/Unofficial-RHEL-CentOS-UniFi-Controller-rpm-packages/m-p/2629864/highlight/true#M355546) from [hobbes1069](https://community.ubnt.com/t5/user/viewprofilepage/user-id/417780)
+- [Docker project](https://github.com/goofball222/unifi) from [goofball222](https://github.com/goofball222)
+- [Guide to install UniFi on Raspberry Pi](https://community.ubnt.com/t5/UniFi-Routing-Switching/Step-By-Step-Tutorial-Guide-Raspberry-Pi-with-UniFi-controller/m-p/2470231/highlight/true#M105133) from [SmokingCrop](https://community.ubnt.com/t5/user/viewprofilepage/user-id/376543)
 - [API browser tool](https://github.com/Art-of-WiFi/UniFi-API-browser) from [sloofmaster](https://community.ubnt.com/t5/user/viewprofilepage/user-id/294674)
 - [JSON config builder tool](https://github.com/florisvdk/unifi-json-tool) from [florisvdk](https://community.ubnt.com/t5/user/viewprofilepage/user-id/695837)
 - [Use external MongoDB server](https://community.ubnt.com/t5/UniFi-Wireless/External-MongoDB-Server/m-p/1711073/highlight/true#M188357) from [UBNT-JoeHughes](https://community.ubnt.com/t5/user/viewprofilepage/user-id/346704)
