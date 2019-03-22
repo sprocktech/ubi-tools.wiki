@@ -1,1 +1,1 @@
-Welcome to the easy-ubnt wiki!
+### [UniFi Network Notes](https://github.com/sprockteam/easy-ubnt/wiki/UniFi-Network-Notes)
