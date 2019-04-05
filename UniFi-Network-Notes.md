@@ -31,6 +31,21 @@ Do you have questions? Do you feel that they are of the "frequent" variety? If s
   - A: **You can restart dnsmasq with a force-reload and it will re-read the hosts file.**
     - [Original answer by unifimynet](https://community.ubnt.com/t5/UniFi-Routing-Switching/How-clear-local-client-DNS-entries-registed-via-DHCP-in-USG/m-p/2178760/highlight/true#M70380)
 
+## Helpful UBNT Articles
+
+- [Installing the Controller](https://help.ubnt.com/hc/en-us/articles/360012282453-UniFi-How-to-Install-Upgrade-the-UniFi-Controller-Software)
+- [TCP/UDP ports used](https://help.ubnt.com/hc/en-us/articles/218506997-UniFi-Ports-Used)
+- [Intro to firewall rules](https://help.ubnt.com/hc/en-us/articles/115003173168-UniFi-USG-Firewall-Introduction-to-Firewall-Rules)
+- [Disable interVLAN routing](https://help.ubnt.com/hc/en-us/articles/115010254227-UniFi-USG-Firewall-How-to-Disable-InterVLAN-Routing)
+- [Best practice for mDNS/Chromecast](https://help.ubnt.com/hc/en-us/articles/360001004034-UniFi-Best-Practices-for-Managing-Chromecast-Google-Home-on-UniFi-Network)
+- [Troubleshooting Wi-Fi](https://help.ubnt.com/hc/en-us/articles/360012947634-UniFi-Troubleshooting-Slow-Wi-Fi-Speeds-)
+- [How to view log files](https://help.ubnt.com/hc/en-us/articles/204959834-UniFi-How-to-View-Log-Files)
+- [Capturing debug information, using tcpdump](https://help.ubnt.com/hc/en-us/articles/227129127-UniFi-Methods-for-Capturing-Useful-Debug-Information)
+- [About the config.properties file](https://help.ubnt.com/hc/en-us/articles/205146040-UniFi-Explaining-the-config-properties-File)
+- [Advanced configuration with JSON file](https://help.ubnt.com/hc/en-us/articles/215458888-UniFi-USG-Advanced-Configuration)
+- [And a lot more...](https://help.ubnt.com/hc/en-us/categories/200320654-UniFi-Wireless)
+- [No, really, you need to see this...](https://help.ubnt.com/hc/en-us/categories/200320654-UniFi-Wireless)
+
 ## USG Config File Examples
 
 [mDNS Repeater by SprockTech](https://community.ubnt.com/t5/UniFi-Routing-Switching/mDNS-repeater-on-USG/m-p/2561622/highlight/true#M116921)
