@@ -21,7 +21,7 @@ Do you have questions? Do you feel that they are of the "frequent" variety? If s
 
 > In 5.3.x (and later) this is possible and can be configured in your system.properties file. _([UBNT-JoeHughes](https://community.ubnt.com/t5/UniFi-Wireless/External-MongoDB-Server/m-p/1711073/highlight/true#M188357))_
 
-**Q: How do I clear old hostnames from the hosts file on my USG?**
+**Q: How do I update DNS hostnames after editing the hosts file on my USG?**
 
 > You can restart dnsmasq with a force-reload and it will re-read the hosts file. _([unifimynet](https://community.ubnt.com/t5/UniFi-Routing-Switching/How-clear-local-client-DNS-entries-registed-via-DHCP-in-USG/m-p/2178760/highlight/true#M70380))_
 
