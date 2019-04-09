@@ -1,48 +1,43 @@
 ## FAQs
-Do you have questions? Do you feel that they are of the "frequent" variety? If so, then feel free to peruse this fine list of questions to see if you can find an answer.
+Do you have questions? Do you feel that they are of the "frequent" variety? If so, then feel free to peruse this list of questions to see if you can find an answer.
 
-- Q: Why isn't the latest stable Controller version available via `apt-get update` after it's been announced on the community forum?
+**Q: Why isn't the latest stable Controller version available via `apt-get update` after it's been announced on the community forum?**
 
-  - A: **One week from the time a release goes stable (on the community forum), it will be pushed to the download site, Debian/Ubuntu/Cloud Key repos, etc.**
-    - [Original answer by UBNT-MikeD](https://community.ubnt.com/t5/UniFi-Wireless/Notes-on-UniFi-releases-Stable-Candidate-Stable-repos-download/m-p/1800676/highlight/true#M203780)
+> One week from the time a release goes stable (on the community forum), it will be pushed to the download site, Debian/Ubuntu/Cloud Key repos, etc. _([UBNT-MikeD](https://community.ubnt.com/t5/UniFi-Wireless/Notes-on-UniFi-releases-Stable-Candidate-Stable-repos-download/m-p/1800676/highlight/true#M203780))_
 
-- Q: Do I have to perform a stepped version upgrade to get the latest version?
+**Q: Do I have to perform a stepped version upgrade to get the latest version?**
 
-  - A: **Nope. You can go direct from most previous versions going back to 3.1.0 to the latest version.**
-    - [Original answer from UBNT-MikeD](https://community.ubnt.com/t5/UniFi-Routing-Switching/UniFi-SDN-Controller-5-6-40-LTS-Stable-has-been-released/m-p/2563704/highlight/true#M117245)
+> Nope. You can go direct from most previous versions going back to 3.1.0 to the latest version. _([UBNT-MikeD](https://community.ubnt.com/t5/UniFi-Routing-Switching/UniFi-SDN-Controller-5-6-40-LTS-Stable-has-been-released/m-p/2563704/highlight/true#M117245))_
 
-- Q: Why can't I adopt a UAP-AC Gen1, UAP-AC Outdoor and/or PicoM2 device into my 5.7.x or newer Controller?
+**Q: Why can't I adopt a UAP-AC Gen1, UAP-AC Outdoor and/or PicoM2 device into my 5.7.x or newer Controller?**
 
-  - A: **UniFi Controller 5.6.x will be the LTS release for the UAP-AC and UAP-AC-Outdoor models (and PicoM2).**
-    - [Original answer by UBNT-APieper](https://community.ubnt.com/t5/UniFi-Updates-Blog/UAP-AC-UAP-AC-Outdoor-LTS-Announcement/ba-p/2059058)
+> UniFi Controller 5.6.x will be the LTS release for the UAP-AC and UAP-AC-Outdoor models (and PicoM2). _([UBNT-APieper](https://community.ubnt.com/t5/UniFi-Updates-Blog/UAP-AC-UAP-AC-Outdoor-LTS-Announcement/ba-p/2059058))_
 
-- Q: Help, I can't login! How do I reset my Controller admin password?
+**Q: How do I reset my Controller admin password?**
 
-  - A: **Update the salted hash that's stored in the database.**
-    - [Original answer by UBNT-MikeD](https://community.ubnt.com/t5/UniFi-Wireless/Controller-not-letting-me-change-admin-password/m-p/1560546/highlight/true#M160088)
+> Connect via SSH and update the salted hash that's stored in the database. _([UBNT-MikeD](https://community.ubnt.com/t5/UniFi-Wireless/Controller-not-letting-me-change-admin-password/m-p/1560546/highlight/true#M160088))_
 
-- Q: Can I use an external MongoDB server?
+**Q: Can I use an external MongoDB server?**
 
-  - A: **In 5.3.x (and later) this is possible and can be configured in your system.properties file.**
-    - [Original answer by UBNT-JoeHughes](https://community.ubnt.com/t5/UniFi-Wireless/External-MongoDB-Server/m-p/1711073/highlight/true#M188357)
+> In 5.3.x (and later) this is possible and can be configured in your system.properties file. _([UBNT-JoeHughes](https://community.ubnt.com/t5/UniFi-Wireless/External-MongoDB-Server/m-p/1711073/highlight/true#M188357))_
 
-- Q: How do I clear old hostnames from the hosts file on my USG?
+**Q: How do I clear old hostnames from the hosts file on my USG?**
 
-  - A: **You can restart dnsmasq with a force-reload and it will re-read the hosts file.**
-    - [Original answer by unifimynet](https://community.ubnt.com/t5/UniFi-Routing-Switching/How-clear-local-client-DNS-entries-registed-via-DHCP-in-USG/m-p/2178760/highlight/true#M70380)
+> You can restart dnsmasq with a force-reload and it will re-read the hosts file. _([unifimynet](https://community.ubnt.com/t5/UniFi-Routing-Switching/How-clear-local-client-DNS-entries-registed-via-DHCP-in-USG/m-p/2178760/highlight/true#M70380))_
 
 ## Helpful UBNT Articles
 
-- [Installing the Controller](https://help.ubnt.com/hc/en-us/articles/360012282453-UniFi-How-to-Install-Upgrade-the-UniFi-Controller-Software)
-- [TCP/UDP ports used](https://help.ubnt.com/hc/en-us/articles/218506997-UniFi-Ports-Used)
-- [Intro to firewall rules](https://help.ubnt.com/hc/en-us/articles/115003173168-UniFi-USG-Firewall-Introduction-to-Firewall-Rules)
-- [Disable interVLAN routing](https://help.ubnt.com/hc/en-us/articles/115010254227-UniFi-USG-Firewall-How-to-Disable-InterVLAN-Routing)
+- [How to install the Controller](https://help.ubnt.com/hc/en-us/articles/360012282453-UniFi-How-to-Install-Upgrade-the-UniFi-Controller-Software)
+- [What TCP/UDP ports are used](https://help.ubnt.com/hc/en-us/articles/218506997-UniFi-Ports-Used)
+- [Intro to firewall rules on the USG](https://help.ubnt.com/hc/en-us/articles/115003173168-UniFi-USG-Firewall-Introduction-to-Firewall-Rules)
+- [How to disable interVLAN routing](https://help.ubnt.com/hc/en-us/articles/115010254227-UniFi-USG-Firewall-How-to-Disable-InterVLAN-Routing)
 - [Best practice for mDNS/Chromecast](https://help.ubnt.com/hc/en-us/articles/360001004034-UniFi-Best-Practices-for-Managing-Chromecast-Google-Home-on-UniFi-Network)
-- [Troubleshooting Wi-Fi](https://help.ubnt.com/hc/en-us/articles/360012947634-UniFi-Troubleshooting-Slow-Wi-Fi-Speeds-)
+- [Troubleshooting Wi-Fi issues](https://help.ubnt.com/hc/en-us/articles/360012947634-UniFi-Troubleshooting-Slow-Wi-Fi-Speeds-)
 - [How to view log files](https://help.ubnt.com/hc/en-us/articles/204959834-UniFi-How-to-View-Log-Files)
-- [Capturing debug information, using tcpdump](https://help.ubnt.com/hc/en-us/articles/227129127-UniFi-Methods-for-Capturing-Useful-Debug-Information)
+- [Capturing debug information and using tcpdump](https://help.ubnt.com/hc/en-us/articles/227129127-UniFi-Methods-for-Capturing-Useful-Debug-Information)
 - [About the config.properties file](https://help.ubnt.com/hc/en-us/articles/205146040-UniFi-Explaining-the-config-properties-File)
-- [Advanced configuration with JSON file](https://help.ubnt.com/hc/en-us/articles/215458888-UniFi-USG-Advanced-Configuration)
+- [Advanced configuration of the USG with config.gateway.json](https://help.ubnt.com/hc/en-us/articles/215458888-UniFi-USG-Advanced-Configuration)
+- [How to get access to beta firmware](https://help.ubnt.com/hc/en-us/articles/204908664-How-To-Sign-Up-for-Early-Access)
 - [And a lot more...](https://help.ubnt.com/hc/en-us/categories/200320654-UniFi-Wireless)
 - [No, really, you need to see this...](https://help.ubnt.com/hc/en-us/categories/200320654-UniFi-Wireless)
 
@@ -104,12 +99,36 @@ Do you have questions? Do you feel that they are of the "frequent" variety? If s
 }
 ```
 
-## Tips and Tricks
-- [Use MongoDB 3.6.x or newer](https://community.ubnt.com/t5/UniFi-Routing-Switching/MongoDB-3-6/m-p/2204064/highlight/true#M73372) by bkohler
-- [Delete a stuck admin account](https://community.ubnt.com/t5/UniFi-Routing-Switching/Two-problems-with-Cloud-Access-I-can-t-figure-out/m-p/2619083/highlight/true#M125569) by SprockTech
-- [Clear invalid “connectivity” settings in the database](https://community.ubnt.com/t5/UniFi-Wireless/Wireless-uplink-hidden-on-Debian-9-controller-but-not-Windows/m-p/2661429/highlight/true#M363007) by SprockTech
+## Quick Tips and Tricks
+[Use MongoDB 3.6.x or newer by bkohler](https://community.ubnt.com/t5/UniFi-Routing-Switching/MongoDB-3-6/m-p/2204064/highlight/true#M73372)
+```
+mv /usr/bin/mongod /usr/bin/mongod.bin
+touch /usr/bin/mongod
+chmod +x /usr/bin/mongod
+vi /usr/bin/mongod
+```
+/usr/bin/mongod:
+```
+#!/bin/bash
+cleaned_args=$(echo $* | sed -e 's/--nohttpinterface//')
+/usr/bin/mongod.bin ${cleaned_args}
+```
 
-## Advanced Stuff
+***
+
+[Delete a ghost admin account by SprockTech](https://community.ubnt.com/t5/UniFi-Routing-Switching/Two-problems-with-Cloud-Access-I-can-t-figure-out/m-p/2619083/highlight/true#M125569)
+```
+mongo --port 27117 ace --eval 'db.admin.deleteOne({"email": "example@email.com"})'
+```
+
+***
+
+[Clear invalid “connectivity” settings in the database by SprockTech](https://community.ubnt.com/t5/UniFi-Wireless/Wireless-uplink-hidden-on-Debian-9-controller-but-not-Windows/m-p/2661429/highlight/true#M363007)
+```
+mongo --port 27117 ace --eval 'db.setting.deleteMany({key: "connectivity", site_id:{$exists: false}})'
+```
+
+## Advanced Walkthroughs
 - [Multiple WAN IPs mapped to different destinations](https://community.ubnt.com/t5/UniFi-Routing-Switching/USG-Pro-Multiple-WAN-IPS-mapped-to-various-internal-locations/m-p/1770942/highlight/true#M29969) by ACoghlan
 - [Install PIM for Lutron and Control4](https://community.ubnt.com/t5/UniFi-Routing-Switching-Feature/Add-PIM-support-on-USG/idc-p/2609519/highlight/true#M6447) by feitoitav
 
