@@ -131,6 +131,7 @@ mongo --port 27117 ace --eval 'db.setting.deleteMany({key: "connectivity", site_
 ## Advanced Walkthroughs
 - [Multiple WAN IPs mapped to different destinations](https://community.ubnt.com/t5/UniFi-Routing-Switching/USG-Pro-Multiple-WAN-IPS-mapped-to-various-internal-locations/m-p/1770942/highlight/true#M29969) by ACoghlan
 - [Install PIM for Lutron and Control4](https://community.ubnt.com/t5/UniFi-Routing-Switching-Feature/Add-PIM-support-on-USG/idc-p/2609519/highlight/true#M6447) by feitoitav
+- [OpenVPN setup on the USG](https://community.ubnt.com/t5/UniFi-Routing-Switching/How-To-OpenVPN-Server-Configuration-on-the-USG/m-p/1683424/highlight/true#M22903) by appleguru
 
 ## Community Projects
 - [REHL/CentOS package](https://community.ubnt.com/t5/UniFi-Wireless/Unofficial-RHEL-CentOS-UniFi-Controller-rpm-packages/m-p/2629864/highlight/true#M355546) by hobbes1069
