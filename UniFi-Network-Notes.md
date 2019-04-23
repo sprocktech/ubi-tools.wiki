@@ -25,6 +25,10 @@ Do you have questions? Do you feel that they are of the "frequent" variety? If s
 
 > You can restart dnsmasq with a force-reload and it will re-read the hosts file. _([unifimynet](https://community.ubnt.com/t5/UniFi-Routing-Switching/How-clear-local-client-DNS-entries-registed-via-DHCP-in-USG/m-p/2178760/highlight/true#M70380))_
 
+**Q: Can I make my custom scripts persist through firmware updates on the USG?**
+
+> You can store files in the /config/scripts folder to persist across firmware upgrades. _([unifimynet](https://community.ubnt.com/t5/UniFi-Routing-Switching/HowTo-protect-your-custom-scripts-across-firmware-versions-run-a/m-p/2147592/highlight/true#M66958))_
+
 ## Helpful UBNT Articles
 
 - [How to install the Controller](https://help.ubnt.com/hc/en-us/articles/360012282453-UniFi-How-to-Install-Upgrade-the-UniFi-Controller-Software)
