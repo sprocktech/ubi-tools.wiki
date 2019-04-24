@@ -29,6 +29,10 @@ Do you have questions? Do you feel that they are of the "frequent" variety? If s
 
 > Yes, store them in the /config/scripts folder to persist across firmware upgrades. _([unifimynet](https://community.ubnt.com/t5/UniFi-Routing-Switching/HowTo-protect-your-custom-scripts-across-firmware-versions-run-a/m-p/2147592/highlight/true#M66958))_
 
+**Q: The fans on my UniFi device are too loud, can I make them quieter?**
+
+> Yes, by installing replacement fans from Noctura. _([osunifi](https://community.ubnt.com/t5/UniFi-Routing-Switching/Replacing-the-Fan-in-a-UniFi-Switch-24-250W-Voltage/m-p/1625801/highlight/true#M19241))_
+
 ## Helpful UBNT Articles
 
 - [How to install the Controller](https://help.ubnt.com/hc/en-us/articles/360012282453-UniFi-How-to-Install-Upgrade-the-UniFi-Controller-Software)
