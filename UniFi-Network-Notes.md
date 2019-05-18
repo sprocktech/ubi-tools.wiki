@@ -7,7 +7,7 @@ Do you have questions? Do you feel that they are of the "frequent" variety? If s
 
 **Q: Do I have to perform a stepped version upgrade to get the latest version?**
 
-> Nope. You can go direct from most previous versions going back to 3.1.0 to the latest version. _([UBNT-MikeD](https://community.ubnt.com/t5/UniFi-Routing-Switching/UniFi-SDN-Controller-5-6-40-LTS-Stable-has-been-released/m-p/2563704/highlight/true#M117245))_
+> Nope. You can go direct from most previous versions, going back to 3.1.0, to the latest version. Note, however, that if a new patch version of the 5.6 branch is released, a newer patch version of the latest stable branch will also need to be released before you can upgrade.  _([UBNT-MikeD](https://community.ubnt.com/t5/UniFi-Routing-Switching/UniFi-SDN-Controller-5-6-40-LTS-Stable-has-been-released/m-p/2563704/highlight/true#M117245))_
 
 **Q: Why can't I adopt a UAP-AC Gen1, UAP-AC Outdoor and/or PicoM2 device into my 5.7.x or newer Controller?**
 
