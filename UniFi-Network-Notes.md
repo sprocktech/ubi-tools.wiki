@@ -107,6 +107,21 @@ Do you have questions? Do you feel that they are of the "frequent" variety? If s
 }
 ```
 
+[Static IP assignment for VPN clients based on solution shared by jdtemple911](https://community.ui.com/questions/USG-FreeRadius-and-L2TP-VPN-Static-Ip-address/017d0a4e-ed2c-43de-a152-d7e65cea23d5)
+```
+{  
+   "service":{  
+      "radius-server":{  
+         "user":{  
+            "bob":{  
+               "ip-address":"192.168.10.10"
+            }
+         }
+      }
+   }
+}
+```
+
 ## Quick Tips and Tricks
 [Use MongoDB 3.6.x or newer by bkohler](https://community.ubnt.com/t5/UniFi-Routing-Switching/MongoDB-3-6/m-p/2204064/highlight/true#M73372)
 ```
@@ -138,7 +153,7 @@ mongo --port 27117 ace --eval 'db.setting.deleteMany({key: "connectivity", site_
 
 ## Advanced Walkthroughs
 - [Multiple WAN IPs mapped to different destinations](https://community.ubnt.com/t5/UniFi-Routing-Switching/USG-Pro-Multiple-WAN-IPS-mapped-to-various-internal-locations/m-p/1770942/highlight/true#M29969) by ACoghlan
-- [Install PIM for Lutron and Control4](https://community.ubnt.com/t5/UniFi-Routing-Switching-Feature/Add-PIM-support-on-USG/idc-p/2609519/highlight/true#M6447) by feitoitav
+- [Install PIM for Lutron and Control4](https://community.ui.com/questions/Unifi-Made-Control4-s-Do-Not-Use-List-PIM-Support/dceb1f03-dab9-4215-ab3b-5b7061c9816e#answer/ba43d01e-765c-402c-8940-af32cf6fe950) by feitoitav
 - [OpenVPN setup on the USG](https://community.ubnt.com/t5/UniFi-Routing-Switching/How-To-OpenVPN-Server-Configuration-on-the-USG/m-p/1683424/highlight/true#M22903) by appleguru
 - [OpenVPN setup with RADIUS auth](https://gist.github.com/jcconnell/ec3c942c818a571d97f5ceaf954a37b0) by jcconnell
 
