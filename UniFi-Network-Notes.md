@@ -161,7 +161,8 @@ mongo --port 27117 ace --eval 'db.setting.deleteMany({key: "connectivity", site_
 - [REHL/CentOS package](https://community.ubnt.com/t5/UniFi-Wireless/Unofficial-RHEL-CentOS-UniFi-Controller-rpm-packages/m-p/2629864/highlight/true#M355546) by hobbes1069
 - [Raspberry Pi install guide](https://community.ubnt.com/t5/UniFi-Routing-Switching/Step-By-Step-Tutorial-Guide-Raspberry-Pi-with-UniFi-controller/m-p/2470231/highlight/true#M105133) by SmokingCrop
 - [Docker project](https://github.com/goofball222/unifi) by goofball222
-- [API browser tool](https://github.com/Art-of-WiFi/UniFi-API-browser) by sloofmaster
+- [API browser tool in PHP](https://github.com/Art-of-WiFi/UniFi-API-browser) by sloofmaster
+- [API browser tool in Python](https://github.com/brontide/unifiapi) by brontide
 - [JSON config builder tool](https://github.com/florisvdk/unifi-json-tool) by florisvdk
 - [Signal and throughput tests](https://community.ubnt.com/t5/UniFi-Wireless-Beta/UniFi-Signal-and-Throughput-Tests/m-p/2192979/highlight/true#M61417) by Jardin_Espanol
 - [DNS-based ad blocking](https://community.ubnt.com/t5/UniFi-Routing-Switching/HowTo-Ad-blocking-using-dnsmasq-d-instead-of-etc-hosts/m-p/2143511/highlight/true#M66463) by unifimynet
