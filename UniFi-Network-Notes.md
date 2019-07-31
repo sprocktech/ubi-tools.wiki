@@ -170,4 +170,5 @@ mongo --port 27117 ace --eval 'db.setting.deleteMany({key: "connectivity", site_
 
 ## Misc
 - [UniFi inform protocol notes](https://github.com/jk-5/unifi-inform-protocol)
+- [More UniFi inform protocol notes](https://github.com/mcrute/ubntmfi/blob/master/inform_protocol.md)
 - [Decrypt UNF backup files](https://github.com/zhangyoufu/unifi-backup-decrypt)
