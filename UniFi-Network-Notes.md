@@ -51,7 +51,7 @@ Do you have questions? Do you feel that they are of the "frequent" variety? If s
 
 ## USG Config File Examples
 
-[Setup S2S VPN when public IP is on the modem instead of USG interface](https://community.ui.com/questions/A-site-to-Site-VPN-where-one-side-of-the-USG-is-behind-NAT-/cfa4c60e-cf17-4c8c-90db-480176965790)
+[S2S VPN when public IP is on modem by JP1008](https://community.ui.com/questions/A-site-to-Site-VPN-where-one-side-of-the-USG-is-behind-NAT-/cfa4c60e-cf17-4c8c-90db-480176965790)
 ```
 {
   "vpn": {
