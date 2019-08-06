@@ -51,6 +51,25 @@ Do you have questions? Do you feel that they are of the "frequent" variety? If s
 
 ## USG Config File Examples
 
+[Setup S2S VPN when public IP is on the modem instead of USG interface](https://community.ui.com/questions/A-site-to-Site-VPN-where-one-side-of-the-USG-is-behind-NAT-/cfa4c60e-cf17-4c8c-90db-480176965790)
+```
+{
+  "vpn": {
+    "ipsec": {
+      "site-to-site": {
+        "peer": {
+          "<usg.wan.ip.address>": {
+            "authentication": {
+              "id": "<modem.public.ip.address>"
+            }
+          }
+        }
+      }
+    }
+  }
+}
+```
+
 [mDNS Repeater by SprockTech](https://community.ubnt.com/t5/UniFi-Routing-Switching/mDNS-repeater-on-USG/m-p/2561622/highlight/true#M116921)
 ```
 {
