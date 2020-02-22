@@ -1,6 +1,10 @@
 ## FAQs
 Do you have questions? Do you feel that they are of the "frequent" variety? If so, then feel free to peruse this list of questions to see if you can find an answer.
 
+**Q: How do I shutdown my UDM/UDM-Pro?**
+
+> You can manually shutdown your device using [sysreq-trigger](https://oper.io/?p=linux:manual_restart_with_sysrq-trigger). _([Diamenz](https://community.ui.com/questions/UDM-Pro-Feature-Shutdown-not-restart-command/1dd73a5c-43cc-4bb7-93c4-84a8c8d1d13f#answer/18a21be6-30fb-417b-9c66-3c3efdbdd9ab))_
+
 **Q: Why isn't the latest stable Controller version available via `apt-get update` after it's been announced on the community forum?**
 
 > One week from the time a release goes stable (on the community forum), it will be pushed to the download site, Debian/Ubuntu/Cloud Key repos, etc. _([UBNT-MikeD](https://community.ubnt.com/t5/UniFi-Wireless/Notes-on-UniFi-releases-Stable-Candidate-Stable-repos-download/m-p/1800676/highlight/true#M203780))_
