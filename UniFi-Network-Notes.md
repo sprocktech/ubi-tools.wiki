@@ -4,6 +4,11 @@ Do you have questions? Do you feel that they are of the "frequent" variety? If s
 **Q: How do I shutdown my UDM/UDM-Pro?**
 
 > You can manually shutdown your device using [sysreq-trigger](https://oper.io/?p=linux:manual_restart_with_sysrq-trigger). _([Diamenz](https://community.ui.com/questions/UDM-Pro-Feature-Shutdown-not-restart-command/1dd73a5c-43cc-4bb7-93c4-84a8c8d1d13f#answer/18a21be6-30fb-417b-9c66-3c3efdbdd9ab))_
+```
+echo 1 > /proc/sys/kernel/sysrq 
+echo s > /proc/sysrq-trigger
+echo o > /proc/sysrq-trigger
+```
 
 **Q: Why isn't the latest stable Controller version available via `apt-get update` after it's been announced on the community forum?**
 
