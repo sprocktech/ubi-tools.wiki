@@ -24,19 +24,32 @@ echo o > /proc/sysrq-trigger
 
 **Q: How do I reset my Controller admin password?**
 
-> Connect via SSH and update the salted hash that's stored in the database. _([UBNT-MikeD](https://community.ubnt.com/t5/UniFi-Wireless/Controller-not-letting-me-change-admin-password/m-p/1560546/highlight/true#M160088))_
+> Connect via SSH and update the salted hash that's stored in the database. _([UBNT-MikeD](https://community.ui.com/questions/Controller-not-letting-me-change-admin-password/3837caaa-2207-4eb7-8bf2-3e9d3ee2627a#answer/ba7d53ad-4162-4895-9973-a3cfbf177e65))_
+```
+# this resets the password for 'admin' to 'password'
+mongo --port 27117 ace --eval 'db.admin.update( { "name" : "admin" }, { $set : { "x_shadow" : "$6$9Ter1EZ9$lSt6/tkoPguHqsDK0mXmUsZ1WE2qCM4m9AQ.x9/eVNJxws.hAxt2Pe8oA9TFB7LPBgzaHBcAfKFoLpRQlpBiX1" } } )'
+```
 
 **Q: Can I use an external MongoDB server?**
 
-> In 5.3.x (and later) this is possible and can be configured in your system.properties file. _([UBNT-JoeHughes](https://community.ubnt.com/t5/UniFi-Wireless/External-MongoDB-Server/m-p/1711073/highlight/true#M188357))_
+> In 5.3.x (and later) this is possible and can be configured in your `system.properties` file. _([UBNT-JoeHughes](https://community.ui.com/questions/External-MongoDB-Server/d311a8f8-43b6-4aeb-859d-eefec9dc1bbc#answer/b8a080b0-d05a-493c-914c-c804709c8d4a))_
+```
+db.mongo.local=false
+db.mongo.uri=mongodb://user:password@host:port/unifi-ace
+statdb.mongo.uri=mongodb://user:password@host:port/unifi-ace_stat
+unifi.db.name=unifi-ace
+```
 
 **Q: How do I update DNS hostnames after editing the hosts file on my USG?**
 
-> You can restart dnsmasq with a force-reload and it will re-read the hosts file. _([unifimynet](https://community.ubnt.com/t5/UniFi-Routing-Switching/How-clear-local-client-DNS-entries-registed-via-DHCP-in-USG/m-p/2178760/highlight/true#M70380))_
+> You can restart dnsmasq with a force-reload and it will re-read the hosts file. _([unifimynet](https://community.ui.com/questions/How-clear-local-client-DNS-entries-registed-via-DHCP-in-USG/93e58d69-19f2-4268-8078-aba32ff21aee#answer/26824a0f-ab39-4c55-9023-9640fd45f6cb))_
+```
+sudo /etc/init.d/dnsmasq force-reload
+```
 
 **Q: Can I make my custom scripts persist through upgrades on the USG?**
 
-> Yes, store them in the /config/scripts folder to persist across firmware upgrades. _([unifimynet](https://community.ubnt.com/t5/UniFi-Routing-Switching/HowTo-protect-your-custom-scripts-across-firmware-versions-run-a/m-p/2147592/highlight/true#M66958))_
+> Yes, store them in the `/config/scripts` folder to persist across firmware upgrades. _([unifimynet](https://community.ubnt.com/t5/UniFi-Routing-Switching/HowTo-protect-your-custom-scripts-across-firmware-versions-run-a/m-p/2147592/highlight/true#M66958))_
 
 **Q: The fans on my UniFi device are too loud, can I make them quieter?**
 
