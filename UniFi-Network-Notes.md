@@ -10,6 +10,10 @@ echo s > /proc/sysrq-trigger
 echo o > /proc/sysrq-trigger
 ```
 
+**Q: My USG won't upgrade to the latest firmware, it says that the `image does not support the device` when I try to upgrade. How do I fix this?**
+
+> There is an issue with the 4.4.36 USG firmware that prevents an upgrade to 4.4.44 due to a compatibility check failure. This check can be bypassed by commenting out the `exit 1` command on line `504` of `/usr/bin/ubnt-upgrade`. _([UI-JSee](https://community.ui.com/questions/USG3-Firmware-wont-upgrade-Stock-4-4-36-5146617-greater-4-4-44-5213844/37c27af4-4db2-4dbe-9d00-80bd647ea74f#answer/480c3a96-813c-4433-b362-8641367a1697))_
+
 **Q: Why isn't the latest stable Controller version available via `apt-get update` after it's been announced on the community forum?**
 
 > One week from the time a release goes stable (on the community forum), it will be pushed to the download site, Debian/Ubuntu/Cloud Key repos, etc. _([UBNT-MikeD](https://community.ubnt.com/t5/UniFi-Wireless/Notes-on-UniFi-releases-Stable-Candidate-Stable-repos-download/m-p/1800676/highlight/true#M203780))_
