@@ -1,6 +1,10 @@
 ## FAQs
 Do you have questions? Do you feel that they are of the "frequent" variety? If so, then feel free to peruse this list of questions to see if you can find an answer.
 
+**Q: Why am I seeing a wireless network starting with `element-` on my AP?**
+
+> This network is for UniFi element adoption, and shows up if you don't have a wireless network setup on the untagged/default VLAN. Starting in controller version 5.12.46, you can disable this in classic mode settings, under Site, check `Enabled wireless uplink` and uncheck `Enable element adoption` then uncheck `Enabled wireless uplink` and save. Then delete the `element-` wireless network. _([UI-Glenn](https://community.ui.com/questions/UDM-Pro-When-I-enable-Guest-Control-all-non-guest-Wi-fi-clients-dont-have-internet-anymore/c2f742ab-6e7e-407a-993c-ad22f87ff6f3#answer/bf787452-32d9-4aaf-82b5-32dc47bb3768))_
+
 **Q: How do I shutdown my UDM/UDM-Pro?**
 
 > You can manually shutdown your device using [sysreq-trigger](https://oper.io/?p=linux:manual_restart_with_sysrq-trigger). _([Diamenz](https://community.ui.com/questions/UDM-Pro-Feature-Shutdown-not-restart-command/1dd73a5c-43cc-4bb7-93c4-84a8c8d1d13f#answer/18a21be6-30fb-417b-9c66-3c3efdbdd9ab))_
