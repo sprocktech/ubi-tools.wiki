@@ -4,6 +4,7 @@ db.site.findOne({"name":"abcdefgh"})
 ```
 
 ### Find site by description set in configuration
+_Note: This is was is set as 'Site Name' in the configuration_
 ```
 db.site.findOne({"desc":"Site"})
 ```
