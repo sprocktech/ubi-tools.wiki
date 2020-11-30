@@ -1,6 +1,6 @@
-### Mongo query command for default UniFi installs
+### Mongo query command example for default UniFi installs
 ```
-mongo --quiet --port 27117 ace --eval '<query>'
+mongo --quiet --port 27117 ace --eval 'db.site.findOne({"name":"abcdefgh"})'
 ```
 
 ### Find site by name used in URL
