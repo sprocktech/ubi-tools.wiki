@@ -1,5 +1,15 @@
 ### Find site by name used in URL
-`db.site.findOne({"name":"abcdefgh"})`
+```
+db.site.findOne({"name":"abcdefgh"})
+```
 
-### Find site by description in configuration
-`db.site.findOne({"desc":"Site"})`
+### Find site by description set as "Site Name" in configuration
+```
+db.site.findOne({"desc":"Site"})
+```
+
+### Reset admin password
+_Note: This sets the admin account with the name 'admin' to use 'password' for the password_
+```
+db.admin.update({"name":"admin"},{$set:{"x_shadow":"$6$9Ter1EZ9$lSt6/tkoPguHqsDK0mXmUsZ1WE2qCM4m9AQ.x9/eVNJxws.hAxt2Pe8oA9TFB7LPBgzaHBcAfKFoLpRQlpBiX1"}})
+```
