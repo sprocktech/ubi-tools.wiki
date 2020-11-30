@@ -14,3 +14,8 @@ _Note: This sets the admin account with the name 'admin' to use 'password' for t
 ```
 db.admin.update({"name":"admin"},{$set:{"x_shadow":"$6$9Ter1EZ9$lSt6/tkoPguHqsDK0mXmUsZ1WE2qCM4m9AQ.x9/eVNJxws.hAxt2Pe8oA9TFB7LPBgzaHBcAfKFoLpRQlpBiX1"}})
 ```
+
+### Delete invalid connectivity settings
+```
+db.setting.deleteMany({key:"connectivity",site_id:{$exists:false}})
+```
