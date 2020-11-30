@@ -1,4 +1,5 @@
 ### Mongo query command example for default UniFi installs
+_Note: The --quiet switch is optional, but useful when piping to jq for instance_
 ```
 mongo --quiet --port 27117 ace --eval 'db.site.findOne({"name":"abcdefgh"})'
 ```
