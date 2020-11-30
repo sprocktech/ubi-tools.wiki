@@ -1,24 +1,24 @@
 ### Mongo query command example for default UniFi installs
 _Note: The --quiet switch is optional, but useful when piping to jq for instance_
 ```
-mongo --quiet --port 27117 ace --eval 'db.site.findOne({"name":"abcdefgh"})'
+mongo --quiet --port 27117 ace --eval 'db.site.findOne({name:"abcdefgh"})'
 ```
 
 ### Find site by name used in URL
 ```
-db.site.findOne({"name":"abcdefgh"})
+db.site.findOne({name:"abcdefgh"})
 ```
 
 ### Find site by description set in configuration
 _Note: This is what is set as 'Site Name' in the configuration_
 ```
-db.site.findOne({"desc":"Site"})
+db.site.findOne({desc:"Site"})
 ```
 
 ### Reset admin password
 _Note: This sets the admin account with the name 'admin' to use 'password' for the password_
 ```
-db.admin.update({"name":"admin"},{$set:{"x_shadow":"$6$9Ter1EZ9$lSt6/tkoPguHqsDK0mXmUsZ1WE2qCM4m9AQ.x9/eVNJxws.hAxt2Pe8oA9TFB7LPBgzaHBcAfKFoLpRQlpBiX1"}})
+db.admin.update({name:"admin"},{$set:{x_shadow:"$6$9Ter1EZ9$lSt6/tkoPguHqsDK0mXmUsZ1WE2qCM4m9AQ.x9/eVNJxws.hAxt2Pe8oA9TFB7LPBgzaHBcAfKFoLpRQlpBiX1"}})
 ```
 
 ### Delete invalid connectivity settings
