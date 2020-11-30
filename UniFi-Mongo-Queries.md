@@ -1,3 +1,8 @@
+### Mongo query command for default UniFi installs
+```
+mongo --quiet --port 27117 ace --eval '<query>'
+```
+
 ### Find site by name used in URL
 ```
 db.site.findOne({"name":"abcdefgh"})
