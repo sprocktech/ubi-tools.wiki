@@ -3,7 +3,7 @@
 db.site.findOne({"name":"abcdefgh"})
 ```
 
-### Find site by description set as "Site Name" in configuration
+### Find site by description set in configuration
 ```
 db.site.findOne({"desc":"Site"})
 ```
