@@ -1,8 +1,12 @@
-### Mongo query command example for default UniFi installs
+## Querying the UniFi Mongo DB 
+By default, the Mongo DB for UniFi Network runs on localhost, port 27117.
+
 _Note: The --quiet switch is optional, but useful when piping to jq for instance_
 ```
-mongo --quiet --port 27117 ace --eval 'db.site.findOne({name:"abcdefgh"})'
+mongo --quiet localhost:27117/ace --eval 'db.site.findOne({name:"abcdefgh"})'
 ```
+
+## Useful Queries
 
 ### Find site by name used in URL
 ```
