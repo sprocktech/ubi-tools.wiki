@@ -68,16 +68,15 @@ sudo /etc/init.d/dnsmasq force-reload
 - [How to install the Controller](https://help.ubnt.com/hc/en-us/articles/360012282453-UniFi-How-to-Install-Upgrade-the-UniFi-Controller-Software)
 - [What TCP/UDP ports are used](https://help.ubnt.com/hc/en-us/articles/218506997-UniFi-Ports-Used)
 - [Intro to firewall rules on the USG](https://help.ubnt.com/hc/en-us/articles/115003173168-UniFi-USG-Firewall-Introduction-to-Firewall-Rules)
-- [How to disable interVLAN routing](https://help.ubnt.com/hc/en-us/articles/115010254227-UniFi-USG-Firewall-How-to-Disable-InterVLAN-Routing)
-- [Best practice for mDNS/Chromecast](https://help.ubnt.com/hc/en-us/articles/360001004034-UniFi-Best-Practices-for-Managing-Chromecast-Google-Home-on-UniFi-Network)
-- [Troubleshooting Wi-Fi issues](https://help.ubnt.com/hc/en-us/articles/360012947634-UniFi-Troubleshooting-Slow-Wi-Fi-Speeds-)
+- [How to disable InterVLAN routing](https://help.ui.com/hc/en-us/articles/115010254227-UniFi-USG-Firewall-How-to-Disable-InterVLAN-Routing)
+- [Best practices for AirPlay/Chromecast](https://help.ui.com/hc/en-us/articles/4409866388887-Best-Practices-for-Managing-AirPlay-Chromecast-on-UniFi-Network)
+- [Troubleshooting Slow Wi-Fi](https://help.ui.com/hc/en-us/articles/360012947634-UniFi-Troubleshooting-Slow-Wi-Fi-Speeds)
 - [How to view log files](https://help.ubnt.com/hc/en-us/articles/204959834-UniFi-How-to-View-Log-Files)
-- [Capturing debug information and using tcpdump](https://help.ubnt.com/hc/en-us/articles/227129127-UniFi-Methods-for-Capturing-Useful-Debug-Information)
+- [Capturing debug information, including using tcpdump](https://help.ubnt.com/hc/en-us/articles/227129127-UniFi-Methods-for-Capturing-Useful-Debug-Information)
 - [About the config.properties file](https://help.ubnt.com/hc/en-us/articles/205146040-UniFi-Explaining-the-config-properties-File)
 - [Advanced configuration of the USG with config.gateway.json](https://help.ubnt.com/hc/en-us/articles/215458888-UniFi-USG-Advanced-Configuration)
 - [How to get access to beta firmware](https://help.ubnt.com/hc/en-us/articles/204908664-How-To-Sign-Up-for-Early-Access)
-- [And a lot more...](https://help.ubnt.com/hc/en-us/categories/200320654-UniFi-Wireless)
-- [No, really, you need to see this...](https://help.ubnt.com/hc/en-us/categories/200320654-UniFi-Wireless)
+- [And more...](https://help.ubnt.com/hc/en-us/categories/200320654-UniFi-Wireless)
 
 ## USG Config File Examples
 
